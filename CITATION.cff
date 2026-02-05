@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: BISON
+message: Brain tIsue SegmentatiOn pipeliNe - Tissue segmentation using random forests and intensity/location priors
+type: software
+authors:
+  - family-names: Dadar
+    given-names: Mahsa
+    affiliation: McGill University
+  - family-names: Collins
+    given-names: D. Louis
+    affiliation: McGill University
+repository-code: https://github.com/mahdadaron/BISON
+url: https://nist.mni.mcgill.ca/tissue-classification/
+license: Other
+abstract: |
+  Accurate differentiation of brain tissue types from MR images is necessary in many neuroscience and clinical applications. BISON (Brain tIsue SegmentatiOn pipeliNe) is a pipeline for tissue segmentation using a random forests classifier and a set of intensity and location priors obtained based on T1w images.
+keywords:
+  - brain segmentation
+  - tissue classification
+  - medical imaging
+  - MRI
+  - random forest
+  - T1-weighted
+version: 1.0.0
+date-released: 2021-01-01
+doi: 10.1002/mrm.28502
+preferred-citation:
+  type: article-journal
+  authors:
+    - family-names: Dadar
+      given-names: Mahsa
+    - family-names: Collins
+      given-names: D. Louis
+  title: "BISON: Brain tissue segmentation pipeline using T1‐weighted magnetic resonance images and a random forest classifier"
+  journal: Magnetic Resonance in Medicine
+  volume: 85
+  issue: 4
+  pages: 1881-1894
+  year: 2021
+  doi: 10.1002/mrm.28502

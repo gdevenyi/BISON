@@ -1,0 +1,12 @@
+[project]
+name = "bison"
+version = "1.0.0"
+description = "Brain tIsue SegmentatiOn pipeliNe - Tissue segmentation using random forests"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.20.0",
+    "SimpleITK>=2.0.0",
+    "scikit-learn>=1.0.0",
+    "joblib>=1.0.0",
+    "matplotlib>=3.3.0",
+]
